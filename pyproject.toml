@@ -3,9 +3,9 @@ requires = ["setuptools>=84.2.1"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "your-project-name"
+name = "dataset-importer"
 version = "0.1.0"
-description = "Short description of what this does"
+description = "Packages to pull down datasets and transform into useable ifs"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
